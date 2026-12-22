@@ -1,0 +1,5 @@
+#!/bin/zsh
+APP_DIR="${0:A:h:h:h}"
+PROJECT_DIR="${APP_DIR:h}"
+cd "$PROJECT_DIR" || exit 1
+exec /Library/Frameworks/Python.framework/Versions/3.12/bin/python3 "$PROJECT_DIR/app_gui.py"
